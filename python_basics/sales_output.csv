@@ -1,0 +1,6 @@
+Order ID,Customer Name,Product Name,Product Price,Quantity Purchased,Total Value,Discount,Shipping Cost,Final Total,Shipping Address,Country Code
+O001,John Doe,Laptop,999.99,1,999.99,105.2,15,961.77,"123 Main St, Springfield, IL",US
+O001,John Doe,Mouse,25.99,2,51.98,105.2,15,961.77,"123 Main St, Springfield, IL",US
+O003,John Doe,Headphones,149.99,1,149.99,25.0,10,234.98,"123 Main St, Springfield, IL",US
+O003,John Doe,Keyboard,99.99,1,99.99,25.0,10,234.98,"123 Main St, Springfield, IL",US
+O002,Jane Smith,Phone,599.99,1,599.99,60.0,5,544.99,"456 Oak St, Seattle, WA",US

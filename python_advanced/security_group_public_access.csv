@@ -1,0 +1,5 @@
+SGName,SGID,VpcId,Port,Protocol,AllowedIP,RuleDescription
+launch-wizard-2,sg-03452f658d68f9ef0,vpc-03eb47fb4592e10e3,22,TCP,0.0.0.0/0,Port 22 open to public internet
+launch-wizard-1,sg-02c893f19f254261f,vpc-03eb47fb4592e10e3,22,TCP,0.0.0.0/0,Port 22 open to public internet
+default,sg-02debdea0bcfef192,vpc-03eb47fb4592e10e3,ALL,ALL,0.0.0.0/0,All traffic allowed from public
+alb,sg-00bb5ae0abd026579,vpc-03eb47fb4592e10e3,ALL,ALL,0.0.0.0/0,All traffic allowed from public

@@ -1,0 +1,5 @@
+IAMRoleName,PolicyName,PolicyType,PermissiveAction,PolicyArn
+AWSServiceRoleForCloudTrail,CloudTrailServiceRolePolicy,Managed (Attached),cloudtrail:*,arn:aws:iam::aws:policy/aws-service-role/CloudTrailServiceRolePolicy
+function-1-role-cqbbmaqx,AmazonEC2FullAccess,Managed (Attached),"ec2:*, elasticloadbalancing:*, cloudwatch:*, autoscaling:*",arn:aws:iam::aws:policy/AmazonEC2FullAccess
+tamhar,AdministratorAccess,Managed (Attached),AdministratorAccess,arn:aws:iam::aws:policy/AdministratorAccess
+try,AdministratorAccess,Managed (Attached),AdministratorAccess,arn:aws:iam::aws:policy/AdministratorAccess
